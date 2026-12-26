@@ -1,0 +1,28 @@
+{
+  "display_title": "CONTOH .dat HANYA OK",
+  "steps": [
+    {
+      "name_before": "Scan produk",
+      "name_after": "Produk OK",
+      "input_type": "barcode",
+      "groups": [
+        {
+          "name": "Kode",
+          "mode": "all"
+        }
+      ]
+    }
+  ],
+  "devices": {
+    "simulate": true
+  },
+  "saving": {
+    "enabled": false
+  },
+  "dat_saving": {
+    "enabled": true,
+    "destination": "C:\\\\DATA\\\\DAT",
+    "filename": "LOT_A",
+    "filter": "ok"
+  }
+}

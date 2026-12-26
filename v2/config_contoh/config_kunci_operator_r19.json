@@ -1,0 +1,34 @@
+{
+  "steps": [
+    {
+      "name_before": "Scan operator",
+      "name_after": "Operator OK",
+      "message_before": "",
+      "input_type": "operator",
+      "lock": true,
+      "groups": [
+        {
+          "name": "ID",
+          "mode": "all"
+        },
+        {
+          "name": "Nama",
+          "mode": "operator_name"
+        }
+      ]
+    },
+    {
+      "name_before": "Scan produk",
+      "name_after": "Produk OK",
+      "message_before": "",
+      "input_type": "barcode",
+      "groups": [
+        {
+          "name": "Kode",
+          "mode": "all"
+        }
+      ]
+    }
+  ],
+  "display_title": "CONTOH KUNCI OPERATOR (r19)"
+}
